@@ -1,0 +1,5 @@
+{
+  "version": "v8.0-bathroom-fsm",
+  "bin_url": "https://raw.githubusercontent.com/Bartchez/czujnik-ruchu/main/firmware.bin",
+  "notes": "Maszyna stanów obecności łazienkowej (EMPTY/ACTIVE/PENDING_OFF), filtr EMA, histereza, asymetryczne podtrzymanie, nieblokująca pętla i heartbeat MQTT."
+}
